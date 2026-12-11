@@ -2,11 +2,11 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>ros2trace</name>
-  <version>9.0.0</version>
+  <version>9.1.0</version>
   <description>The trace command for ROS 2 command line tools.</description>
   <maintainer email="bedard.christophe@gmail.com">Christophe Bedard</maintainer>
   <maintainer email="ingo.luetkebohle@de.bosch.com">Ingo Lütkebohle</maintainer>
-  <license>Apache 2.0</license>
+  <license>Apache-2.0</license>
   <url type="website">https://docs.ros.org/en/rolling/p/ros2trace/</url>
   <url type="repository">https://github.com/ros2/ros2_tracing</url>
   <url type="bugtracker">https://github.com/ros2/ros2_tracing/issues</url>
@@ -21,6 +21,7 @@
   <test_depend>ament_pep257</test_depend>
   <test_depend>ament_xmllint</test_depend>
   <test_depend>python3-pytest</test_depend>
+  <test_depend>python3-pytest-timeout</test_depend>
 
   <export>
     <build_type>ament_python</build_type>
