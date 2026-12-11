@@ -1,3 +1,39 @@
+## ros2_tracing (rolling) - 9.1.0-1
+
+The packages in the `ros2_tracing` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling ros2_tracing --override-release-repository-push-url https://github.com/ros2-gbp/ros2_tracing-release.git -y --no-web` on `Fri, 11 Dec 2026 16:28:56 -0000`
+
+These packages were released:
+- `lttngpy`
+- `ros2trace`
+- `tracetools`
+- `tracetools_launch`
+- `tracetools_launch_examples`
+- `tracetools_read`
+- `tracetools_test`
+- `tracetools_trace`
+
+These packages were explicitly ignored:
+- `test_ros2trace`
+- `test_tracetools`
+- `test_tracetools_launch`
+
+Version of package(s) in repository `ros2_tracing`:
+
+- upstream repository: https://github.com/ros2/ros2_tracing.git
+- release repository: https://github.com/ros2-gbp/ros2_tracing-release.git
+- rosdistro version: `9.0.0-1`
+- old version: `9.0.0-1`
+- new version: `9.1.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## ros2_tracing (lyrical) - 8.10.3-1
 
 The packages in the `ros2_tracing` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --ros-distro lyrical --override-release-repository-push-url git@github.com:ros2-gbp/ros2_tracing-release.git ros2_tracing` on `Tue, 08 Dec 2026 01:32:01 -0000`
