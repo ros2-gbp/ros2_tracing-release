@@ -1,5 +1,3 @@
-import glob
-
 from setuptools import find_packages
 from setuptools import setup
 
@@ -7,11 +5,10 @@ package_name = 'tracetools_launch'
 
 setup(
     name=package_name,
-    version='9.0.0',
+    version='9.1.0',
     packages=find_packages(exclude=['test']),
     data_files=[
         ('share/' + package_name, ['package.xml']),
-        ('share/' + package_name + '/launch', glob.glob('launch/*.launch.*')),
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
     ],
@@ -34,7 +31,7 @@ setup(
         'This package provides a trace action to '
         'launch tracing through a launch file.'
     ),
-    license='Apache 2.0',
+    license='Apache-2.0',
     extras_require={
         'test': [
             'pytest',
