@@ -2,11 +2,18 @@
 Changelog for package lttngpy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-8.10.3 (2026-12-07)
--------------------
+9.1.0 (2026-12-11)
+------------------
 
-* Include granular ``rclcpp`` headers and clean up includes (`#263 <https://github.com/ros2/ros2_tracing/issues/263>`_) (`#280 <https://github.com/ros2/ros2_tracing/issues/280>`_)
-* Contributors: Alejandro Hernandez Cordero
+9.0.1 (2026-11-03)
+------------------
+* Use the SPDX identifier Apache-2.0 in license declarations (`#265 <https://github.com/ros2/ros2_tracing/issues/265>`_)
+* Granular rclcpp/rclcpp.hpp and include what yu use (`#263 <https://github.com/ros2/ros2_tracing/issues/263>`_)
+* use C++ 20 in default. (`#257 <https://github.com/ros2/ros2_tracing/issues/257>`_)
+* Contributors: Alejandro Hernández Cordero, Michael Carroll, Tomoya Fujita
+
+9.0.0 (2026-05-05)
+------------------
 
 8.10.2 (2026-04-30)
 -------------------

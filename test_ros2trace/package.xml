@@ -2,10 +2,10 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>test_ros2trace</name>
-  <version>8.10.3</version>
+  <version>9.1.0</version>
   <description>Tests for the ros2trace package.</description>
   <maintainer email="bedard.christophe@gmail.com">Christophe Bedard</maintainer>
-  <license>Apache 2.0</license>
+  <license>Apache-2.0</license>
   <url type="website">https://github.com/ros2/ros2_tracing</url>
   <url type="repository">https://github.com/ros2/ros2_tracing</url>
   <url type="bugtracker">https://github.com/ros2/ros2_tracing/issues</url>
@@ -22,6 +22,7 @@
   <test_depend>lttngpy</test_depend>
   <test_depend>python3-packaging</test_depend>
   <test_depend>python3-pytest</test_depend>
+  <test_depend>python3-pytest-timeout</test_depend>
   <test_depend>ros2run</test_depend>
   <test_depend>ros2trace</test_depend>
   <test_depend>test_tracetools</test_depend>

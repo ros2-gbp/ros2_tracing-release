@@ -5,7 +5,7 @@ package_name = 'tracetools_read'
 
 setup(
     name=package_name,
-    version='8.10.3',
+    version='9.1.0',
     packages=find_packages(exclude=['test']),
     data_files=[
         ('share/' + package_name, ['package.xml']),
@@ -27,7 +27,7 @@ setup(
     url='https://github.com/ros2/ros2_tracing',
     keywords=[],
     description='Tools for reading traces.',
-    license='Apache 2.0',
+    license='Apache-2.0',
     extras_require={
         'test': [
             'pytest',

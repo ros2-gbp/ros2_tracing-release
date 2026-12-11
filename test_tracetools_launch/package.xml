@@ -2,11 +2,11 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>test_tracetools_launch</name>
-  <version>8.10.3</version>
+  <version>9.1.0</version>
   <description>Tests for the tracetools_launch package.</description>
   <maintainer email="bedard.christophe@gmail.com">Christophe Bedard</maintainer>
   <maintainer email="ingo.luetkebohle@de.bosch.com">Ingo Luetkebohle</maintainer>
-  <license>Apache 2.0</license>
+  <license>Apache-2.0</license>
   <url type="website">https://github.com/ros2/ros2_tracing</url>
   <url type="repository">https://github.com/ros2/ros2_tracing</url>
   <url type="bugtracker">https://github.com/ros2/ros2_tracing/issues</url>
@@ -23,6 +23,7 @@
   <test_depend>launch_xml</test_depend>
   <test_depend>launch_yaml</test_depend>
   <test_depend>python3-pytest</test_depend>
+  <test_depend>python3-pytest-timeout</test_depend>
   <test_depend>test_tracetools</test_depend>
   <test_depend>tracetools_launch</test_depend>
   <test_depend>tracetools_trace</test_depend>
