@@ -1,17 +1,12 @@
 cmake_minimum_required(VERSION 3.20)
 project(test_tracetools)
 
-# Default to C++17
-if(NOT CMAKE_CXX_STANDARD)
-  set(CMAKE_CXX_STANDARD 17)
-  set(CMAKE_CXX_STANDARD_REQUIRED ON)
-endif()
-
 if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
   add_compile_options(-Wall -Wextra -Wpedantic)
 endif()
 
 find_package(ament_cmake REQUIRED)
+find_package(ament_cmake_ros_core REQUIRED)
 
 if(WIN32 OR APPLE OR ANDROID OR BSD)
   set(DISABLED_DEFAULT ON)
@@ -37,6 +32,7 @@ if(BUILD_TESTING)
   find_package(rclcpp REQUIRED)
   find_package(rclcpp_lifecycle REQUIRED)
   find_package(rcpputils REQUIRED)
+  find_package(rmw REQUIRED)
   find_package(std_msgs REQUIRED)
   find_package(std_srvs REQUIRED)
 
@@ -52,6 +48,11 @@ if(BUILD_TESTING)
   endif()
   target_include_directories(${PROJECT_NAME}_mark_process PUBLIC
     "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>"
+  )
+  # Set the C++/C standard (C++20/C17) via ament_cmake_ros_core; this
+  # propagates to the executables that link against this library.
+  target_link_libraries(${PROJECT_NAME}_mark_process PUBLIC
+    ament_cmake_ros_core::ament_ros_defaults
   )
   if(TRACETOOLS_DISABLED)
     target_compile_definitions(${PROJECT_NAME}_mark_process PRIVATE TRACETOOLS_DISABLED)
@@ -182,6 +183,7 @@ if(BUILD_TESTING)
   target_link_libraries(test_service_pong PRIVATE
     ${PROJECT_NAME}_mark_process
     rclcpp::rclcpp
+    rmw::rmw
     std_srvs::std_srvs
   )
 
@@ -258,7 +260,6 @@ if(BUILD_TESTING)
       rmw_connextdds
       rmw_cyclonedds_cpp
       rmw_fastrtps_cpp
-      rmw_fastrtps_dynamic_cpp
       rmw_zenoh_cpp
     )
     get_available_rmw_implementations(rmw_implementations)
