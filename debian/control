@@ -1,0 +1,12 @@
+Source: ros-rolling-tracetools-launch-examples
+Section: misc
+Priority: optional
+Maintainer: "Christophe Bedard" <bedard.christophe@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), ros-rolling-ament-cmake, ros-rolling-ament-cmake-mypy <!nocheck>, ros-rolling-ament-cmake-ros-core, ros-rolling-ament-lint-auto <!nocheck>, ros-rolling-ament-lint-common <!nocheck>, ros-rolling-rclcpp, ros-rolling-std-msgs, ros-rolling-ros-workspace
+Homepage: https://github.com/ros2/ros2_tracing
+Standards-Version: 3.9.2
+
+Package: ros-rolling-tracetools-launch-examples
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-rolling-launch, ros-rolling-launch-ros, ros-rolling-launch-xml, ros-rolling-launch-yaml, ros-rolling-rclcpp, ros-rolling-std-msgs, ros-rolling-tracetools-launch, ros-rolling-ros-workspace
+Description: Example launch files for the tracetools_launch package.
